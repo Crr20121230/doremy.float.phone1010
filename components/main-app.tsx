@@ -159,25 +159,26 @@ function SplashScreen({ ready = false, onEnter }: { ready?: boolean; onEnter?: (
   return (
     <main className="app-root splash-root" onClick={ready ? onEnter : undefined}>
       <section
-        className="phone-shell-wrap splash-shell-wrap"
-        aria-label={TEXT.loading}
-      >
-        <div className="phone-case">
-          <div className="phone-frame">
-            <div className="phone-shell splash-phone-screen">
-              <SplashAnimation />
-              <button
-                type="button"
-                className={ready ? "splash-enter-button splash-enter-button-show" : "splash-enter-button"}
-                disabled={!ready}
-                aria-label="Enter"
-              >
-                <ArrowRight size={18} strokeWidth={1.8} />
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+  className="w-full h-full splash-shell-wrap"
+  aria-label={TEXT.loading}
+>
+  <div className="w-full h-full">
+    <div className="w-full h-full">
+      <div className="w-full h-full splash-phone-screen">
+        <SplashAnimation />
+        <button
+          type="button"
+          className={ready ? "splash-enter-button splash-enter-button-show" : "splash-enter-button"}
+          disabled={!ready}
+          aria-label="Enter"
+        >
+          <ArrowRight size={18} strokeWidth={1.8} />
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+        
     </main>
   );
 }
