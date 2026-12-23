@@ -1470,3 +1470,26 @@
     transform-origin: top left;
   }
 }
+/* 华为 Nova13 全屏适配：去掉手机外壳的边框与内边距 */
+.phone-shell-wrap {
+  --phone-case-padding: 0px !important;
+  --phone-case-border-size: 0px !important;
+  --phone-frame-size: 0px !important;
+  --phone-frame-radius: 0px !important;
+  --phone-case-radius: 0px !important;
+}
+
+.phone-shell-wrap .phone-case,
+.phone-shell-wrap .phone-frame {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.phone-shell-wrap .phone-case::before,
+.phone-shell-wrap .phone-case::after,
+.phone-shell-wrap .phone-frame::before,
+.phone-shell-wrap .phone-frame::after {
+  display: none !important;
+}
