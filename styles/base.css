@@ -264,27 +264,3 @@ a {
   .xl\:text-6xl { font-size: calc(60px*var(--app-text-scale,1)); }
 }
 
-/* ===== 华为 Chrome 114 低渲染补丁 ===== */
-* {
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
-  filter: none !important;
-  text-shadow: none !important;
-  mix-blend-mode: normal !important;
-  animation-duration: 0.01ms !important;
-  animation-iteration-count: 1 !important;
-  transition-duration: 0.01ms !important;
-}
-
-.card, .glass, .panel, .widget,
-[class*="card"], [class*="glass"], [class*="panel"] {
-  background: rgba(248, 246, 245, 0.84) !important;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.08) !important;
-  border: 1px solid rgba(255,255,255,0.5) !important;
-}
-
-body, .background, [class*="bg"] {
-  background-attachment: scroll !important;
-  animation: none !important;
-  filter: none !important;
-}
